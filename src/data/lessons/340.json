@@ -1,0 +1,30 @@
+{
+  "id": 340,
+  "title_ja": "polite request using '~てください' (～てくださいを使った依頼)",
+  "title_th": "รบกวนด้วยคำขอแบบสุภาพ",
+  "category": "Grammar (文法)",
+  "category_th": "ระดับ 5: ไวยากรณ์น่ารู้",
+  "char": "てください",
+  "stroke_count": 8,
+  "how_to_write_ja": "～てくださいを使った依頼は、相手を相手に配慮して依頼を言い出す方法です。",
+  "how_to_write_th": "**การรบกวนด้วยคำขอแบบสุภาพ**  คือการใช้คำ 'てください' เพื่อแสดงความเคารพและแสดงความอยากให้  ",
+  "important_phrases": [
+    {
+      "phrase_ja": "～てください",
+      "romaji": "te-kudasai",
+      "meaning_ja": "formal request (with polite meaning)",
+      "meaning_th": "Formal request (with polite meaning)",
+      "hint": "Remember to use this phrase with politeness, like 'Please' or 'Excuse me' in English. Also, this phrase can be used when you want to ask for something politely."
+    },
+    {
+      "phrase_ja": "依頼 (arigato)",
+      "romaji": "arigato",
+      "meaning_ja": "Thank you",
+      "meaning_th": "ขอขอบคุณ (Khao khong-kha-mu)",
+      "hint": "You can combine this phrase to express gratitude when making a polite request."
+    }
+  ],
+  "explanation_th": "ในภาษาญี่ปุ่น  การรบกวนด้วยคำขอแบบสุภาพ  คือการใช้คำ 'てください' เพื่อแสดงความเคารพและแสดงความอยากให้  โดยใช้คำ 'てください'  กับสิ่งที่ต้องการให้ผู้คนช่วยเหลือ  คำ 'てください'  แสดงถึงความเคารพ และความอยากให้  ใช้คำ  'てください'  กับสิ่งที่ต้องการให้ผู้คนช่วยเหลือ  คำ 'てください'  แสดงถึงความเคารพ และความอยากให้",
+  "tip_th": "ใช้คำ 'てください' ในภาษาไทย  คำนี้หมายถึง 'ทำให้'  แสดงถึงความเคารพ  และความอยากให้  ",
+  "meta_description": "เรียนรู้วิธีการใช้ ~てくださいを使った依頼ในภาษาญี่ปุ่น  ภาษาไทย  เรียนรู้วิธีการใช้ ~てくださいを使った依頼ในภาษาญี่ปุ่น  ภาษาไทย"
+}
