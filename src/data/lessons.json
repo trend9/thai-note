@@ -9434,5 +9434,42 @@
     "explanation_th": "บทเรียนเพื่อเลเวลอัปเรียนรู้การสื่อสารที่เป็นธรรมชาติประจำวัน เพื่อยกระดับความสามารถในการพูดภาษาญี่ปุ่นของคนไทยทีละขั้นตอน",
     "tip_th": "ฝึกฝนออกเสียงตามไฟล์เสียงซ้ำๆ เพื่อความคุ้นชินของรูปปากและกล้ามเนื้อลิ้น",
     "meta_description": "เรียนรู้ภาษาญี่ปุ่นหน้าใหม่ประจำวัน บทที่ 360 ติวเข้มสะกดคำและประโยคจำลอง"
+  },
+  {
+    "id": 361,
+    "title_ja": "寿司屋での注文 (Ordering food at a sushi bar)",
+    "title_th": "สั่งอาหารในร้านอาหาร sushi (สั่งอาหาร sushi)",
+    "category": "Conversation (会話)",
+    "category_th": "ระดับ 5: บทสนทนาในชีวิตประจำวัน",
+    "char": "寿司 (Sushi)",
+    "stroke_count": 8,
+    "how_to_write_ja": "寿司 (sushi) を頼みます。 (Sushi wo tameshimasu) -  I would like to order sushi. ",
+    "how_to_write_th": "สั่ง (Sankha) กับร้านอาหารสยิว (Sune Sushi) โดยใช้ภาษาญี่ปุ่น (Sushi) เพื่อสั่งอาหาร",
+    "important_phrases": [
+      {
+        "phrase_ja": "寿司 (Sushi)",
+        "romaji": "Sushi",
+        "meaning_ja": "寿司 (Sushi) is a dish of vinegared rice topped with various ingredients.",
+        "meaning_th": "อาหารญี่ปุ่นที่ประกอบไปด้วยข้าวผัดและผักต่างๆ เช่น ผลไม้, กุ้ง, ปลา, และอื่นๆ  ",
+        "hint": "Sushi is a popular Japanese dish with vinegared rice topped with various ingredients like fish, seafood, vegetables, and more."
+      },
+      {
+        "phrase_ja": "お刺身 (O-sashimi)",
+        "romaji": "Osashimi",
+        "meaning_ja": "お刺身 (O-sashimi) is a type of sushi made with sliced raw fish.",
+        "meaning_th": "สashimi คืออาหารสัตว์สัตว์ที่สัตว์สด ๆ เช่น ปลาหมึก หรือปลา",
+        "hint": "O-sashimi is a type of sushi made with sliced raw fish."
+      },
+      {
+        "phrase_ja": "お茶 (Ocha)",
+        "romaji": "Ocha",
+        "meaning_ja": "お茶 (Ocha) is Japanese green tea.",
+        "meaning_th": "ชาไทย (Chai Thai) คือ เครื่องดื่มที่มีรสชาติหวานและเป็นของทานเล่น",
+        "hint": "Ocha is Japanese green tea."
+      }
+    ],
+    "explanation_th": "Sushi is a popular dish in Japan and is very common.  To order sushi at a sushi bar, follow these steps.  You can use Japanese to order. 🍣",
+    "tip_th": "Sushi bars are often packed with people, so it is good to order with a small group or with someone who knows what they are ordering. ",
+    "meta_description": "เรียนรู้วิธีสั่งอาหารสยิวในร้านอาหารสยิว! เรียนรู้คำศัพท์ภาษาญี่ปุ่นที่ใช้ในการสั่งอาหาร และเข้าใจวิธีการสั่งอาหารให้ถูกต้อง!"
   }
 ]
