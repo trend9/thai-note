@@ -1,0 +1,30 @@
+{
+  "id": 362,
+  "title_ja": "コンビニでの会計 (Convenience Store Checkout)",
+  "title_th": "สอบถามราคาและชำระเงินในร้านสะดวกซื้อ (How to ask for price and pay at a convenience store)",
+  "category": "e.g. Conversation (会話), Grammar (文法), or Vocabulary (単語)",
+  "category_th": "e.g. 'ระดับ 5: บทสนทนาในชีวิตประจำวัน' or 'ระดับ 6: ไวยากรณ์น่ารู้'",
+  "char": "会計 (kai-kou)",
+  "stroke_count": 8,
+  "how_to_write_ja": "会計 (kai-kou) は、商店で商品を購入した時に支払いを済ませる行為です。",
+  "how_to_write_th": "การชำระเงินที่ร้านค้า เพื่อซื้อสินค้า  ",
+  "important_phrases": [
+    {
+      "phrase_ja": "お会計を please.",
+      "romaji": "O-kaika wo, please.",
+      "meaning_ja": "Would you please proceed with the billing?",
+      "meaning_th": "ขอใบเสร็จด้วยกรุณา",
+      "hint": "It's polite to use the phrase 'お会計を please' when asking for the bill at a convenience store."
+    },
+    {
+      "phrase_ja": "いくらですか。",
+      "romaji": "Ikura desu ka.",
+      "meaning_ja": "How much is this?",
+      "meaning_th": "ราคาเท่าไหร่ครับ",
+      "hint": "Asking for the price using this phrase is polite and will help you get a clear understanding of the cost."
+    }
+  ],
+  "explanation_th": "ในร้านสะดวกซื้อ (Convenience Store) มีหลายวิธีในการถามราคาและชำระเงิน.  การพูดแบบนี้แสดงความเคารพและความสุภาพ. ภาษาไทยใช้คำศัพท์ตามธรรมชาติ เช่น 'ราคาเท่าไหร่' หรือ 'ขอใบเสร็จด้วยกรุณา' เพื่อแสดงความเคารพ. ภาษาไทยใช้คำศัพท์ตามธรรมชาติ เช่น 'ราคาเท่าไหร่' หรือ 'ขอใบเสร็จด้วยกรุณา' เพื่อแสดงความเคารพ. ",
+  "tip_th": "ภาษาไทยใช้คำศัพท์ตามธรรมชาติ เช่น 'ราคาเท่าไหร่' หรือ 'ขอใบเสร็จด้วยกรุณา' เพื่อแสดงความเคารพ. ภาษาไทยใช้คำศัพท์ตามธรรมชาติ เช่น 'ราคาเท่าไหร่' หรือ 'ขอใบเสร็จด้วยกรุณา' เพื่อแสดงความเคารพ. ",
+  "meta_description": "เรียนรู้วิธีการถามราคาและชำระเงินในร้านสะดวกซื้อ (Convenience store checkout) โดยเรียนรู้คำศัพท์และการพูดภาษาไทย! "
+}
