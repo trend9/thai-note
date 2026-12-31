@@ -9662,5 +9662,35 @@
     "explanation_th": "บทเรียนเพื่อเลเวลอัปเรียนรู้การสื่อสารที่เป็นธรรมชาติประจำวัน เพื่อยกระดับความสามารถในการพูดภาษาญี่ปุ่นของคนไทยทีละขั้นตอน",
     "tip_th": "ฝึกฝนออกเสียงตามไฟล์เสียงซ้ำๆ เพื่อความคุ้นชินของรูปปากและกล้ามเนื้อลิ้น",
     "meta_description": "เรียนรู้ภาษาญี่ปุ่นหน้าใหม่ประจำวัน บทที่ 369 ติวเข้มสะกดคำและประโยคจำลอง"
+  },
+  {
+    "id": 370,
+    "title_ja": "polite request using '~てください' (～てくださいを使った依頼)",
+    "title_th": "เรียนรู้การขอด้วย '~てください' (～てくださいを使った依頼)",
+    "category": "Grammar (文法)",
+    "category_th": "Grammar (เรียนรู้เรื่องการใช้ 'てください')",
+    "char": "~てください",
+    "stroke_count": 8,
+    "how_to_write_ja": " 'てください' is a polite particle used in requests.  It is added after the verb to emphasize your desire and respect for the other person's time and decision. ",
+    "how_to_write_th": "คำสั่งด้วย '~てください' คือการพูดขอสิ่งต่างๆโดยแสดงความเคารพและความเห็นชอบต่อทางเลือกของคนอื่น โดยเพิ่มหลังคำพูดเพื่อแสดงความต้องการและความเคารพต่อเวลาและความพยายามของคนอื่น",
+    "important_phrases": [
+      {
+        "phrase_ja": "先生、コーヒーください",
+        "romaji": "shimasu, koffee desu ka",
+        "meaning_ja": "Please give me coffee, sir.",
+        "meaning_th": "ขอน้ำชาหน่อยได้ไหมครับ (khao nam cha niw, dai mai ka)",
+        "hint": "This is an example of requesting something with polite language.  "
+      },
+      {
+        "phrase_ja": "お手伝いします",
+        "romaji": "otē-da-i-shi-masu",
+        "meaning_ja": "I can help.",
+        "meaning_th": "ฉันสามารถช่วยได้",
+        "hint": "Use this phrase to indicate willingness to help when needed. It's a polite and respectful expression of assistance."
+      }
+    ],
+    "explanation_th": "คำพูดที่เหมาะสมในการขอสิ่งต่างๆโดยแสดงความเคารพต่อคนอื่นและความเห็นชอบต่อทางเลือกของเขา โดยการใช้ ~てください  จะแสดงความต้องการอย่างเคารพและความเคารพต่อเวลาและความพยายามของเขา",
+    "tip_th": "การใช้ '~てください'  ควรใช้ในสถานการณ์ที่เหมาะสม เช่น การขอสิ่งของจากคนอื่น การขอความช่วยเหลือ การขอให้ทำอะไรบางอย่าง ภาษาไทยที่เป็นธรรมชาติและสุภาพ  เป็นสิ่งสำคัญในการสร้างความเคารพและความเป็นมิตรกับผู้อื่น",
+    "meta_description": "เรียนรู้การขอด้วย '~てください' (～てくださいを使った依頼) เพื่อพัฒนาทักษะภาษาญี่ปุ่นของคุณ  โดยเฉพาะการใช้ 'てください' เป็นเทคนิคการพูดเพื่อแสดงความเคารพต่อผู้อื่นและความเห็นชอบต่อทางเลือกของเขา"
   }
 ]
